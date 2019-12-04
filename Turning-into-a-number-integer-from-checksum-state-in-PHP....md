@@ -1,4 +1,4 @@
-The following PHP will convert with the function 'convertXCP2Int('abvscge33exw')' an XCP Checksum to a integer/double representative number
+The following PHP will convert with the function '_**convertXCP2Int('abvscge33exw')**_' an XCP Checksum to a integer/double representative number
 
     <?php
     
