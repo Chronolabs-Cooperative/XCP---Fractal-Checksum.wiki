@@ -20,7 +20,7 @@ The following PHP will convert with the function '_**convertXCP2Int('abvscge33ex
     
     if (!function_exists("convertXCP2Int")) {
         function convertXCP2Int($xcp = '', $modulus = 1234567890) {
-            return bcmod(base_convert($xcp, 256, 10), $modulus);
+            return bcmod(base_convert($xcp, 64, 10), $modulus);
         }
     }
     
